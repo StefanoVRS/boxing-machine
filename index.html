@@ -84,7 +84,7 @@ section{padding-block:clamp(64px,7.5vw,112px);position:relative}
 .maq .w0{position:relative;display:grid;grid-template-columns:minmax(280px,440px) 1fr;gap:clamp(36px,7vw,110px);align-items:center}
 .foto{position:relative;width:fit-content;margin-inline:auto}.foto img{width:auto;max-width:100%;height:auto;max-height:min(82svh,860px);position:relative;filter:drop-shadow(0 0 46px rgba(190,50,255,.34)) drop-shadow(0 34px 34px rgba(0,0,0,.6))}
 .foto .pulso{position:absolute;inset:-34px;border-radius:60px;background:radial-gradient(closest-side,rgba(150,60,255,.4),transparent)}
-.foto figcaption{text-align:center;font:400 13px var(--fm);color:var(--text-secondary);margin-top:12px;position:relative}
+.foto figcaption{text-align:center;font:400 13px var(--fm);color:#4F68A8;margin-top:12px;position:relative}
 .datos{list-style:none;padding:0;margin-top:clamp(28px,4vw,52px);display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,4vw,56px)}
 .datos li{padding:24px 0 28px;position:relative;font:700 clamp(20px,1.8vw,26px)/1.2 var(--fd);letter-spacing:-.02em;text-wrap:balance}
 .datos li::before{content:"";position:absolute;left:0;top:0;width:100%;height:2px;background:linear-gradient(90deg,#FF2D55,#FFB02E,#39E56F,#1EC8FF,#8A4DFF);transform-origin:0 50%}
@@ -121,6 +121,11 @@ input[type=number]{width:100%;height:56px;margin-top:8px;border-radius:13px;bord
 .sg{fill:#FF3B30;opacity:.07;transition:opacity .12s}.sg.o{opacity:1;filter:drop-shadow(0 0 7px rgba(255,59,48,.75))}
 .par>div{display:flex;flex-direction:column;justify-content:space-between}input[type=number]{-moz-appearance:textfield;appearance:textfield}input::-webkit-inner-spin-button{-webkit-appearance:none}.par{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid rgba(255,150,170,.2);padding-top:26px}.par dd{font:700 clamp(26px,2.8vw,42px)/1.1 var(--fd);letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin-top:6px}.par dd.vac{font:400 16px/1.4 var(--fb);letter-spacing:0;color:#D9C3CB}
 .avi{position:relative;color:var(--text-secondary);font-size:15px;margin-top:20px}
+/* marca del promedio, debajo de la barra */
+.rng{display:block;position:relative;padding-bottom:26px}
+.prom{position:absolute;top:36px;left:calc(15px + (100% - 30px)*var(--p,0));width:0;height:0;margin-left:-6px;border:6px solid transparent;border-top:0;border-bottom:8px solid #F7F1F8;pointer-events:none}
+.prom span{position:absolute;top:10px;left:0;transform:translateX(-50%);font:400 13px/1 var(--fm);color:var(--text-secondary);white-space:nowrap}
+.slo{font:700 clamp(26px,2.6vw,38px)/1.1 var(--fd);letter-spacing:-.03em;margin-top:30px;text-wrap:balance}
 /* preguntas */
 .faq .w0{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:start}.faq .t{position:sticky;top:120px}
 html{interpolate-size:allow-keywords}details::details-content{height:0;overflow:clip;transition:height .4s var(--e1),content-visibility .4s allow-discrete}details[open]::details-content{height:auto}
@@ -163,7 +168,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 calc(34px + env(safe-area
   <div id="glow" aria-hidden="true"></div>
   <div id="film" aria-hidden="true"><div class="in" id="fin"><div class="p" id="poster"></div><video id="v" preload="none" muted playsinline webkit-playsinline disablepictureinpicture aria-hidden="true" tabindex="-1"></video></div></div>
   <div id="fade" aria-hidden="true"></div>
-  <div class="band b1" data-a="0" data-b=".23"><h1>Apagada, ocupa lugar.</h1><p class="sub">Boxing Machine para bares, boliches y cervecerías.</p></div>
+  <div class="band b1" data-a="0" data-b=".23"><h1>Una máquina que trabaja sola.</h1><p class="sub">Boxing Machine para bares, boliches y cervecerías. O para invertir y ponerla a trabajar.</p></div>
   <div class="band b2" data-a=".26" data-b=".49"><h2>Prendida, junta gente.</h2></div>
   <div class="band b3" data-a=".52" data-b=".76"><h2>Siempre hay uno que dice: a ver.</h2></div>
   <div class="band b4" data-a=".79" data-b="1"><h2>Boxing Machine.</h2><p>Comprala, o ponela en tu local.</p><a class="btn" href="https://wa.me/5491165914198?text=Hola%2C%20quiero%20consultar%20por%20la%20Boxing%20Machine." target="_blank" rel="noopener">Consultar por WhatsApp</a></div>
@@ -175,7 +180,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 calc(34px + env(safe-area
 
 <section class="maq on0 vivo" id="maquina"><img class="bgm" src="assets/fiesta.jpg" width="430" height="552" loading="lazy" alt=""><div class="w0">
  <figure class="foto r"><div class="pulso" aria-hidden="true"></div><i class="regla" aria-hidden="true"></i><img src="assets/maquina.webp" width="895" height="1950" loading="lazy" alt="Máquina de boxeo completa, con luces LED encendidas y marcador rojo"><figcaption>Imagen ilustrativa</figcaption></figure>
- <div><h2 class="t">Dos metros y pico.</h2>
+ <div>
  <ul class="datos"><li class="r">LED de colores en el contorno</li><li class="r">Marcador digital</li><li class="r">Cobra en efectivo y QR</li><li class="r">Base de chapa texturada</li></ul></div>
 </div></section>
 
@@ -184,20 +189,19 @@ footer{border-top:1px solid var(--line);padding:34px 0 calc(34px + env(safe-area
   <button class="btn" id="pr" type="button">Mantené apretado</button><p class="vh" id="pm" aria-live="polite"></p></div>
  <div class="w0 ops" id="ops">
   <article class="op"><h3>Comprala</h3><b>USD&nbsp;6.500</b><p>La máquina y lo que recauda son tuyos.</p><a class="btn" href="https://wa.me/5491165914198?text=Hola%2C%20quiero%20comprar%20la%20Boxing%20Machine%20de%20USD%206.500." target="_blank" rel="noopener">Quiero comprarla</a></article>
-  <article class="op"><h3>Ponela en tu local</h3><b>15&nbsp;%</b><p>De la recaudación bruta es para vos, sin comprarla. Ficha de $2.000 por 2 golpes.</p><a class="btn" href="https://wa.me/5491165914198?text=Hola%2C%20quiero%20la%20Boxing%20Machine%20en%20mi%20local.%20Se%20llama%20___%20y%20queda%20en%20___." target="_blank" rel="noopener">La quiero en mi local</a></article>
+  <article class="op"><h3>Ponela en tu local</h3><b>GRATIS</b><p>No la comprás: la ponemos en tu local. Ficha de $2.000 por 2 golpes.</p><a class="btn" href="https://wa.me/5491165914198?text=Hola%2C%20quiero%20la%20Boxing%20Machine%20en%20mi%20local.%20Se%20llama%20___%20y%20queda%20en%20___." target="_blank" rel="noopener">La quiero en mi local</a></article>
  </div>
 </section>
 
 <section class="cuenta on0" id="cuenta"><div class="w0">
  <h2 class="t">Tu cuenta.</h2>
  <form onsubmit="return false">
-  <label>Fichas por día <output id="o1"></output><input id="f" type="range" min="1" max="100" value="10"></label>
-  <label>Días abiertos por mes <output id="o2"></output><input id="d" type="range" min="1" max="31" value="20"></label>
-  <label>Precio de la ficha <output id="o3"></output><input id="p" type="range" min="500" max="6000" step="100" value="2000"></label>
-  <label>Dólar al que hacés la cuenta ($)<input id="u" type="number" inputmode="numeric" min="1" placeholder="Poné la cotización de hoy"></label>
+  <label>Fichas por día <output id="o1"></output><span class="rng"><input id="f" type="range" min="1" max="100" value="10" data-prom="12"></span></label>
+  <label>Días abiertos por mes <output id="o2"></output><span class="rng"><input id="d" type="range" min="1" max="31" value="20" data-prom="28"></span></label>
+  <label>Precio de la ficha <output id="o3"></output><span class="rng"><input id="p" type="range" min="500" max="6000" step="100" value="2000" data-prom="2000"></span></label>
  </form>
- <div><dl class="res"><div><dt>Recaudación bruta por mes, en pesos</dt><dd class="x" id="t1"></dd></div><div class="par"><div><dt>Si la ponés en tu local, tu 15&nbsp;%</dt><dd id="t2"></dd></div><div><dt>Si la comprás, para cubrir USD&nbsp;6.500</dt><dd id="t3"></dd></div></div></dl>
- <p class="avi">Son tus números, no una promesa. No descuenta gastos ni impuestos.</p></div>
+ <div><dl class="res"><div><dt>Recaudación por mes, en pesos</dt><dd class="x" id="t1"></dd></div></dl>
+ <p class="slo">Rinde como un departamento alquilado. Cuesta seis veces menos.</p></div>
 </div></section>
 
 <section class="faq on0"><div class="w0"><h2 class="t">Antes de escribir.</h2>
@@ -205,7 +209,6 @@ footer{border-top:1px solid var(--line);padding:34px 0 calc(34px + env(safe-area
  <details><summary>¿Y si la quiero en mi local sin comprarla?</summary><p>Te queda el 15&nbsp;% de la recaudación bruta.</p></details>
  <details><summary>¿Cuánto vale jugar?</summary><p>La ficha es de $2.000 y da 2 golpes.</p></details>
  <details><summary>¿Cómo paga el que juega?</summary><p>En efectivo o con QR.</p></details>
- <details><summary>¿Cuánto mide?</summary><p>Dos metros y pico de alto.</p></details>
  <details><summary>¿Qué mando para ponerla en mi local?</summary><p>La ubicación, tus días fuertes y unas fotos del lugar.</p></details></div>
 </div></section>
 
@@ -291,11 +294,10 @@ const GS=all('#t1 g').map(g=>[...g.children]),PT=all('#t1 circle');
 function marca(n){const t=String(Math.round(n)).padStart(8,' ');GS.forEach((g,k)=>g.forEach((q,m)=>q.classList.toggle('o',t[k]!==' '&&MP[+t[k]].includes(m))));PT[0].classList.toggle('o',n>=1e6);PT[1].classList.toggle('o',n>=1e3)}
 let mv=0,mt=0,mr=null,visto=false;
 function corre(){const d=mt-mv;if(RM.matches||Math.abs(d)<400){mv=mt;mr=null;marca(mv);return}mv+=d*.16;marca(mv);mr=requestAnimationFrame(corre)}
-function calc(){const f=+$('f').value,d=+$('d').value,p=+$('p').value,u=+$('u').value,t=f*d*p,ms=6500*u/t;$('o1').textContent=f;$('o2').textContent=d;$('o3').textContent=ar(p);$('t1v').textContent=ar(t);$('t2').textContent=ar(t*.15);
- $('t3').classList.toggle('vac',!(u>0));$('t3').textContent=u>0?ms.toLocaleString('es-AR',{maximumFractionDigits:1})+(ms.toFixed(1)==='1.0'?' mes':' meses'):'Poné el dólar y lo ves acá.';
+function calc(){const f=+$('f').value,d=+$('d').value,p=+$('p').value,t=f*d*p;$('o1').textContent=f;$('o2').textContent=d;$('o3').textContent=ar(p);$('t1v').textContent=ar(t);
  ['f','d','p'].forEach(i=>{const e=$(i);e.style.setProperty('--v',(e.value-e.min)/(e.max-e.min)*100+'%')});
  mt=t;if(visto&&mr===null)mr=requestAnimationFrame(corre)}
-['f','d','p','u'].forEach(i=>$(i).addEventListener('input',calc));marca(0);calc();
+['f','d','p'].forEach(i=>{const e=$(i),v=+e.dataset.prom,m=document.createElement('i');m.className='prom';m.setAttribute('aria-hidden','true');m.style.setProperty('--p',(v-e.min)/(e.max-e.min));m.innerHTML='<span></span>';m.firstChild.textContent='Promedio '+(i==='p'?ar(v):v);e.after(m);e.addEventListener('input',calc)});marca(0);calc();
 new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){visto=true;o.disconnect();calc()}},{threshold:.4}).observe($('t1'));
 </script>
 </body></html>
